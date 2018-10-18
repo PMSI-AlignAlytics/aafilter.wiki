@@ -7,10 +7,9 @@ The library files are located in `/projects/aafilter`
 ## Local setup
 **IMPORTANT:** It's required to have _Alytic_ and _Serfalytic_ dev environments running
 
-*`git clone https://github.com/AAMarcosHannecke/aafilter.git`
+* `git clone https://github.com/AAMarcosHannecke/aafilter.git`
 * Install dependencies `npm install`
-* [Directive properties](https://github.com/AAMarcosHannecke/aafilter#directive-properties). 
-Pass the required properties in the filter directive located `src/app/app.component.html`. 
+* Pass the required properties in the filter directive located `src/app/app.component.html`. [Directive properties](https://github.com/AAMarcosHannecke/aafilter#directive-properties). 
 ```
 <aa-filter
   endpoint="http://localhost:9000/api/v2/sources/2"
