@@ -14,8 +14,7 @@ Pass the required properties in the filter directive located `src/app/app.compon
 ```
 <aa-filter
   endpoint="http://localhost:9000/api/v2/sources/2"
-  cardEndpoint="http://localhost:9000/api/v2/decks/1/cards/1"
->
+  cardEndpoint="http://localhost:9000/api/v2/decks/1/cards/1">
 </aa-filter>
 ```
 
