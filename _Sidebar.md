@@ -1,1 +1,1 @@
-Create and Publish library to NPM
+Create custom sidebar
