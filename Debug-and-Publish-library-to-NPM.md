@@ -9,7 +9,7 @@ The library files are located in `/projects/aafilter`
 
 * `git clone https://github.com/AAMarcosHannecke/aafilter.git`
 * Install dependencies `npm install`
-* Pass the required properties in the filter directive located `src/app/app.component.html`. [Directive properties](https://github.com/AAMarcosHannecke/aafilter#directive-properties). 
+* Pass the required properties in the filter directive located `src/app/app.component.html`. <br> More details [Directive properties](https://github.com/AAMarcosHannecke/aafilter#directive-properties). 
 ```
 <aa-filter
   endpoint="http://localhost:9000/api/v2/sources/2"
