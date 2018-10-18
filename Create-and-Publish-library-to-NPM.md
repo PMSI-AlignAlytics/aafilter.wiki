@@ -11,7 +11,13 @@ The library files are located in `/projects/aafilter`
 * Install dependencies `npm install`
 * [Directive properties](https://github.com/AAMarcosHannecke/aafilter#directive-properties). 
 Pass the required properties in the filter directive located `src/app/app.component.html`. 
-
+```
+<aa-filter
+  endpoint="http://localhost:9000/api/v2/sources/2"
+  cardEndpoint="http://localhost:9000/api/v2/decks/1/cards/1"
+>
+</aa-filter>
+```
 
 ## Publish library on NPM
 1. `ng build aafilter` - Build library for production
