@@ -1,5 +1,3 @@
-# Debug and Publish library to NPM
-
 ## Library files
 The library files are located in `/projects/aafilter`
 
