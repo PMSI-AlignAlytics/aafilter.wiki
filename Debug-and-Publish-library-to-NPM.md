@@ -1,4 +1,4 @@
-# Create and Publish library to NPM
+# Debug and Publish library to NPM
 `git clone https://github.com/AAMarcosHannecke/aafilter.git`
 
 ## Library files
