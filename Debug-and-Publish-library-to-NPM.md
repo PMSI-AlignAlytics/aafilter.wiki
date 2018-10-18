@@ -16,7 +16,7 @@ The library files are located in `/projects/aafilter`
   cardEndpoint="http://localhost:9000/api/v2/decks/1/cards/1">
 </aa-filter>
 ```
-* Start application `npm start` by default running in *Port 4200*
+* Start application `npm start`. By default running in **Port 4200**
 
 ## Publish library on NPM
 1. `ng build aafilter` - Build library for production
