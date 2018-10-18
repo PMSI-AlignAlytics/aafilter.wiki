@@ -9,7 +9,7 @@ The library files are located in `/projects/aafilter`
 
 
 ## Publish library on NPM
-1. Build library for production `ng build aafilter`
-2. Change directory `cd /dist/aafilter`
-3. Login into NPM account `npm login`
-4. Publish library `npm publish`
+1. `ng build aafilter` - Build library for production
+2. `cd /dist/aafilter` - Change directory 
+3. `npm login` - Login into NPM account 
+4. `npm publish` - Publish library 
