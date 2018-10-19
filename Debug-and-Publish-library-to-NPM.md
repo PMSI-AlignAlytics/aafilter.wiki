@@ -11,6 +11,7 @@
 </aa-filter>
 ```
 * Start application `npm start`. By default running in **http://localhost:4200**
+* **CORS** google chrome extension  [CORS  google chrome extension](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en)
 
 ## Modify Library files
 The library files are located in `/projects/aafilter`
