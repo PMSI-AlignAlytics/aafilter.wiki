@@ -21,7 +21,7 @@ The library files are located in `/projects/aafilter`
 * **/projects/aafilter/src/lib/aafilter.module.ts**
 
 ## Publish library on NPM
-1. npm version patch
+1. `npm version patch` - Update version number
 2. `ng build aafilter` - Build library for production
 3. `cd /dist/aafilter` - Change directory 
 4. `npm login` - Login into NPM account 
